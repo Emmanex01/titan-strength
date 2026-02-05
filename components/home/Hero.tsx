@@ -5,8 +5,8 @@ import Image from 'next/image'
 
 const Hero = () => {
   return (
-    <div className='h-screen grid grid-cols-2'>
-      <div className='bg-amber-200 text-center flex flex-col gap-8 justify-center px-4 md:items-start md:text-left'>
+    <div className='h-screen grid grid-cols-1 md:grid-cols-2'>
+      <div className=' text-center flex flex-col gap-8 justify-center px-4 md:items-start md:text-left'>
         <div>
            <p className='text-2xl font-bold'>
                 Welcome to <span className='text-blue-500'>Titan Strength</span>
@@ -26,9 +26,9 @@ const Hero = () => {
             </Button>
         </Link>
       </div>
-      <div className='bg-pink-300'>
+      <div className=''>
         <Image
-          src="/Gymbro.jpg"
+          src="/Gymperson.png"
           alt="Hero Image"
             width={800}
             height={600}
