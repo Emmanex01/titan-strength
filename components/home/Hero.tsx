@@ -26,14 +26,16 @@ const Hero = () => {
             </Button>
         </Link>
       </div>
-      <div className=''>
-        <Image
-          src="/Gymperson.png"
-          alt="Hero Image"
-            width={800}
-            height={600}
-            className="w-full h-full object-cover"
-        />
+      <div className='h-full w-full flex items-center justify-center p-4'>
+        <div className='relative h-80 w-full'>
+          <Image
+            src="/Gymperson.png"
+            alt="Hero Image"
+              fill
+              className="w-full h-full object-cover"
+          />
+        </div>
+        
       </div>
     </div>
   )

@@ -21,7 +21,7 @@ const Whychoose = () => {
         }         
     ]
   return (
-    <div className='h-screen grid grid-cols-1 md:grid-cols-2 mt-10'>
+    <div className='grid grid-cols-1 md:grid-cols-2 mt-10'>
       <div className='p-10'>
         <h2 className='text-5xl font-bold mb-10'>Why Choose Titan Strength?</h2>
         <ul className='flex flex-col gap-4 pr-16'>
@@ -43,46 +43,42 @@ const Whychoose = () => {
             }
         </ul>
       </div>
-      <div className='grid grid-cols-1 md:grid-cols-2 gap-4 p-10 bg-black'>
-        <div className='grid grid-cols-1 gridr'>
+      <div className='grid grid-cols-1 md:grid-cols-2 md:grid-rows-2  gap-4 p-10'>
+        <div className='relative h-80 w-full'>
             <Image 
                 src="/equipment1.jpg" 
                 alt="Why Choose Titan Strength" 
-                width={800} 
-                height={800}
-                className='rounded-4xl'
+                fill
+                className='rounded-4xl w-full object-cover'
             />
+        </div>
+        <div className='relative h-80 w-full'>
             <Image 
-                src="/equipment1.jpg" 
+                src="/equipment3.jpg" 
                 alt="Why Choose Titan Strength" 
-                width={500} 
-                height={500}
-                className='rounded-4xl'
+                fill
+                className='rounded-4xl w-full object-cover'
             />
-
+        </div>
+            
+        <div className='relative h-80 w-full'>
             <Image 
-                src="/Gymbro.jpg" 
+                src="/equipment2.jpg" 
                 alt="Why Choose Titan Strength" 
-                width={500} 
-                height={500}
-                className='rounded-4xl'
+                fill
+                className='rounded-4xl w-full object-cover'
             />
         </div>
         
-        <Image 
-            src="/equipment2.jpg" 
-            alt="Why Choose Titan Strength" 
-            width={500} 
-            height={500}
-            className='rounded-4xl'
-        />
-        <Image 
-            src="/Gymbro.jpg" 
-            alt="Why Choose Titan Strength" 
-            width={500} 
-            height={500}
-            className='rounded-4xl'
-        />
+        <div className='relative h-80 w-full'>
+            <Image 
+                src="/equipment4.jpg" 
+                alt="Why Choose Titan Strength" 
+                fill
+                className='rounded-4xl w-full object-cover'
+            />
+        </div>
+        
       </div>
     </div>
   )
